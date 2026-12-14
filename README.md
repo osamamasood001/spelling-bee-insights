@@ -52,9 +52,11 @@ Unlike typical spoiler sites that expose the entire answer list immediately, Spe
 
 
 ### 7. Historical Puzzle Archive
-- Complete digital archive spanning thousands of past puzzles from 2018 to today.
-- Permanent dated URLs with letter matrices, solutions and past Queen Bee thresholds.
-
+Complete digital archive spanning thousands of past puzzles from 2018 till mid of october 2026.
+Explore the below related articles:
+- https://beedailyinsights.com/statistics/research/spelling-bee-letter-frequency/
+- https://beedailyinsights.com/statistics/research/spelling-bee-pangram-statistics/
+- https://beedailyinsights.com/statistics/research/spelling-bee-puzzle-difficulty/
 
 ---
 
